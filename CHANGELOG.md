@@ -15,6 +15,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - **ruff pinned exactly** (`ruff==0.17.1` in `requirements-dev.txt`): with `select = ["ALL"]`, a floating `>=` range let any new ruff release enable new lint rules in CI. The devcontainer now installs ruff at that same pinned version instead of the latest.
 
+### Removed
+
+- **`version-bump.yml` workflow**: the manual version-bump workflow added in 1.9.14 never ran (0 runs); 1.10.0 was released without it. Bump with `make release` (or edit the version by hand) and push a `v*` tag as before.
+
 ## [1.10.0] - 2026-05-11
 
 ### Added
